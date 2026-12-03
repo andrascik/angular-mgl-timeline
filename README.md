@@ -1,4 +1,5 @@
 # angular-mgl-timeline
+# obsolete project
 
 [![npm version](https://badge.fury.io/js/angular-mgl-timeline.svg)](https://badge.fury.io/js/angular-mgl-timeline)
 
